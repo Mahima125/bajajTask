@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/bfhl.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/bfhl",
+      "dest": "/api/bfhl.js",
+      "methods": [
+        "POST"
+      ]
+    }
+  ],
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
